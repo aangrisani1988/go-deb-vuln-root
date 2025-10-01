@@ -1,0 +1,52 @@
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# Go build artifacts
+**/bin/
+**/obj/
+**/pkg/
+**/*.exe
+**/*.dll
+**/*.so
+**/*.dylib
+
+# Go test artifacts
+**/*.test
+**/*.out
+**/coverage.txt
+**/.coverage
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# CI/CD
+.github/
+
+# Documentation
+*.md
+LICENSE
+docs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Vendor (if used)
+vendor/
+
+# Logs
+*.log
